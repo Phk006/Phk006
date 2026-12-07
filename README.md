@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09171C,40:173A40,100:24766F&height=220&section=header&text=Prajwal%20HK&fontSize=68&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Python%20Developer%20%7C%20Builder&descAlignY=59&descSize=18" width="100%"/>
+<img src="./profile-banner.svg" width="100%" alt="Animated profile banner for Prajwal HK"/>
 
 <br/>
 
