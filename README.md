@@ -161,11 +161,11 @@ An AI-powered city discovery experience focused on exploring Bengaluru's communi
 
 ---
 
-### 👨‍💻 04. Collab-Code — Code Together
+### 👨‍💻 04. Career Memory Ai
 
 <a href="https://workflow-redesign.vercel.app/">**Explore Project →**</a>
 
-A collaborative coding platform concept for technical interviews, pair programming, and code reviews, with AI-assisted problem-solving.
+Bringing your Linkdin career story into one secure searchable place.
 
 `Developer Tools` `Collaboration` `AI`
 
